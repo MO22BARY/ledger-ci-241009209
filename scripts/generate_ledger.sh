@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 # Generates a Markdown Payment Ledger Audit Report from all CSV batches in a directory.
 
-CARD_NUMBER=4111-2222-3333-4444
 target_dir="${1:-batches}"
 maintainer_id="241009209"
 high_value_limit=950
